@@ -4,6 +4,7 @@ The **Employee Management Full-Stack Application** is a modern, feature-rich sys
 
 Designed with scalability and maintainability in mind, this application is also fully containerized with Docker, orchestrated with Kubernetes, and supports CI/CD pipelines & blue/green and canary deployment techniques through Jenkins, making it an ideal blueprint for real-world enterprise applications.
 
+
 <p align="center">
   <a href="https://employee-manage-app.vercel.app" target="_blank">
     <img src="img/logo.png" alt="Employee Management Full-Stack Application Logo" style="border-radius: 10px" width="35%"/>
